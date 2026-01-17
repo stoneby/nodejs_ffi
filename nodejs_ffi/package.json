@@ -1,0 +1,20 @@
+{
+  "name": "aga10-ffi",
+  "version": "1.0.0",
+  "description": "Node.js FFI wrapper for libaga10.so",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test_aga10.js"
+  },
+  "keywords": [
+    "ffi",
+    "aga10",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ffi-napi": "^4.0.3",
+    "ref-napi": "^3.0.3"
+  }
+}
