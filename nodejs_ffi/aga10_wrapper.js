@@ -1,36 +1,37 @@
 const ffi = require('ffi-napi');
 const ref = require('ref-napi');
 const ref_struct = require('ref-struct-napi');
+const ref_array = require("ref-array-napi");
 
 // Define the AGA10STRUCT structure
 const AGA10STRUCT = ref_struct({
-    lStatus: ref.types.long,
-    bForceUpdate: ref.types.bool,
-    adMixture: ref.arrayType(ref.types.double, 21), // NUMBEROFCOMPONENTS is 21
-    dPb: ref.types.double,
-    dTb: ref.types.double,
-    dPf: ref.types.double,
-    dTf: ref.types.double,
-    dMrx: ref.types.double,
-    dZb: ref.types.double,
-    dZf: ref.types.double,
-    dFpv: ref.types.double,
-    dDb: ref.types.double,
-    dDf: ref.types.double,
-    dRhob: ref.types.double,
-    dRhof: ref.types.double,
-    dRD_Ideal: ref.types.double,
-    dRD_Real: ref.types.double,
-    dHo: ref.types.double,
-    dH: ref.types.double,
-    dS: ref.types.double,
-    dCpi: ref.types.double,
-    dCp: ref.types.double,
-    dCv: ref.types.double,
-    dk: ref.types.double,
-    dKappa: ref.types.double,
-    dSOS: ref.types.double,
-    dCstar: ref.types.double,
+  lStatus: ref.types.long,
+  bForceUpdate: ref.types.bool,
+  adMixture: ref_array(ref.types.double, 21), // NUMBEROFCOMPONENTS is 21
+  dPb: ref.types.double,
+  dTb: ref.types.double,
+  dPf: ref.types.double,
+  dTf: ref.types.double,
+  dMrx: ref.types.double,
+  dZb: ref.types.double,
+  dZf: ref.types.double,
+  dFpv: ref.types.double,
+  dDb: ref.types.double,
+  dDf: ref.types.double,
+  dRhob: ref.types.double,
+  dRhof: ref.types.double,
+  dRD_Ideal: ref.types.double,
+  dRD_Real: ref.types.double,
+  dHo: ref.types.double,
+  dH: ref.types.double,
+  dS: ref.types.double,
+  dCpi: ref.types.double,
+  dCp: ref.types.double,
+  dCv: ref.types.double,
+  dk: ref.types.double,
+  dKappa: ref.types.double,
+  dSOS: ref.types.double,
+  dCstar: ref.types.double,
 });
 
 // Create a pointer type for AGA10STRUCT
